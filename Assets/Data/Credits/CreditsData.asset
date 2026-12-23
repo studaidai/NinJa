@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1080486e5b8fb9145bcd0164a8ed8b3a, type: 3}
+  m_Name: CreditsData
+  m_EditorClassIdentifier: 
+  title: "\u5236\u4F5C\u4EBA\u5458\u540D\u5355"
+  subtitle: "\u611F\u8C22\u6E38\u73A9"
+  sections:
+  - heading: "\u6E38\u620F\u7B56\u5212   "
+    names: "\u73A9\u6CD5\u8BBE\u8BA1\t\u6881\u5C55\u96C4\n\u5173\u5361\u8BBE\u8BA1\t\u6881\u5C55\u96C4\n\u7CFB\u7EDF\u8BBE\u8BA1\t\u6881\u5C55\u96C4"
+  - heading: "\u7A0B\u5E8F\u5F00\u53D1    "
+    names: "\u5BA2\u6237\u7AEF\u7A0B\u5E8F\t\t\u6881\u5C55\u96C4\n\u73A9\u6CD5\u7A0B\u5E8F\t\t\u6881\u5C55\u96C4\n\u5DE5\u5177\u652F\u6301\t\t\u6881\u5C55\u96C4"
+  - heading: "\u7F8E\u672F\u8BBE\u8BA1  "
+    names: "\u89D2\u8272\u539F\u753B\t\u8C46\u5305\n\u573A\u666F\u7F8E\u672F\t\u6881\u5C55\u96C4\n\u754C\u9762\u8BBE\u8BA1\t\u6881\u5C55\u96C4\n\u7279\u6548\u5236\u4F5C\t\u6881\u5C55\u96C4"
+  - heading: "\u97F3\u9891\u5236\u4F5C    "
+    names: "\u97F3\u4E50\u5236\u4F5C\t\u5468\u6770\u4F26\n\u97F3\u6548\u8BBE\u8BA1\t\u6881\u5C55\u96C4"
+  - heading: "\u6D4B\u8BD5\u4E0E\u53CD\u9988"
+    names: "\u6D4B\u8BD5\u56E2\u961F\t\u6881\u5C55\u96C4\n\u793E\u533A\u53CD\u9988\t\u6881\u5C55\u96C4"
+  - heading: "\u7279\u522B\u9E23\u8C22"
+    names: "\u6240\u6709\u53C2\u4E0E\u6D4B\u8BD5\u4E0E\u53CD\u9988\u7684\u73A9\u5BB6\n\u611F\u8C22\u4F60\u4EEC\u7684\u652F\u6301\u4E0E\u966A\u4F34"
